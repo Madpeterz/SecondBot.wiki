@@ -2,7 +2,9 @@
 by setting
 
 > Http_Enable to true
+
 > Http_Host to http://*:8080
+
 > Security_WebUIKey to a vaild code (12 letters+numbers long or more)
 
 you will be able to connect to the bot via HTTP and use the webUI
