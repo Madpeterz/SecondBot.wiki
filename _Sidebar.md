@@ -1,3 +1,4 @@
+### Scripts
 | Type      | Description |
 | ----------- | ----------- |
 | Signed command      | Hello world       |
