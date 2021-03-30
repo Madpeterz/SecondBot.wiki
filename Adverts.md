@@ -6,7 +6,7 @@ advert_X
 	_content
 	_notice [true|false]
 	
-	_group_X
+	_group_Y
 	
 	_active_days
 	_active_hour
