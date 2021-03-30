@@ -23,35 +23,35 @@ advert_1_hour		=  13
 advert_1_min		=  45
 `````
 
-**{X}**
+#### {X}
 
 the advert id (starting at 1)
 
-**{Y}**
+#### {Y}
 
 the group id as part of an advert {X}
 
-**active_{X}_hour**
+#### active_{X}_hour
 
 0 to 23
 
 -1 for all hours
 
-**advert_{X}_min**
+#### advert_{X}_min
 
 0 to 59
 
 -1 for  0 and 30
 
 
-**advert_{X}_days**
+#### advert_{X}_days
 
 0 to 6 [0 is monday] as a csv
 
 for example 0,2,4,6
 
 
-**advert_{X}_notice**
+#### advert_{X}_notice
 
 true or false
 
@@ -59,6 +59,6 @@ if false only content is used sent to the groupchat
 
 if true title and content [and optional attachment] are sent via notice
 
-**advert_{X}_group_{Y}**
+#### advert_{X}_group_{Y}
 
 the UUID of the group to send to
