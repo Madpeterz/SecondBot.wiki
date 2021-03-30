@@ -25,6 +25,8 @@ advert_1_min		=  45
 
 #### {X}
 
+***
+
 the advert id (starting at 1)
 
 #### {Y}
