@@ -70,7 +70,7 @@ if false only content is used sent to the groupchat
 if true title and content [and optional attachment] are sent via notice
 
 
-#### advert_{X}_group_{Y}
+#### ```advert_{X}_group_{Y}```
 ***
 
 the UUID of the group to send to
