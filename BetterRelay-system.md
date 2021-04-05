@@ -35,6 +35,8 @@ To config the relay please use the settings below.
 
 
     target-type
+	    discordTTS
+		    target-config: serverid@serverchannel
 	    discord
 		    target-config: serverid@serverchannel
 	
@@ -49,3 +51,8 @@ To config the relay please use the settings below.
 
         http
             target-config: full url
+
+
+notes:
+
+discordTTS - acts the same as discord but enables Text to Speech output
