@@ -1,7 +1,6 @@
 This is to replace the old broken relay thats currently built into the bot
 
 CustomRelay_X
-
            _asJson="true"
 
            _sourceType="discord"
