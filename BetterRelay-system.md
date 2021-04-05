@@ -1,56 +1,60 @@
 This is to replace the old broken relay thats currently built into the bot
 
+CustomRelay_X
+           _asJson="true"
+           _sourceType="discord"
+           _sourceFilter="123451231235@12351312321"
+           _targetType="localchat"
+           _targetConfig="4"
 
-> CustomRelay_1 = "encode-as-json::true,source-type::discord,source-filter::123451231235@12351312321,target-type::localchat,target-config::4"
-
-> CustomRelay_2 = "encode-as-json::false,source-type::discord,source-filter::123451231235@12351312321,target-type::localchat,target-config::4"
+example
+```
+CustomRelay_1_asJson="false"
+CustomRelay_1_sourceType="discord"
+CustomRelay_1_sourceFilter="123451231235@12351312321"
+CustomRelay_1_targetType="localchat"
+CustomRelay_1_targetConfig="4"
+```
 
 or via the config file
-customrelays
-
->{
->"CustomRelays": [
->	encode-as-json::false,source-type::discord,source-filter::123451231235@12351312321,target-type::chat,target-config::4
->]
-}
 
 To config the relay please use the settings below.
 
 
-    source-type
+    sourceType
 	    discord
-		    source-filter: serverid@serverchannel
+		    sourceFilter: serverid@serverchannel
 	
 	    localchat
-		    source-filter: talker uuid or "all"
+		    sourceFilter: talker uuid or "all"
 
 	    avatarim
-		    source-filter: avatar uuid or "all"
+		    sourceFilter: avatar uuid or "all"
 
 	    objectim
-		    source-filter: object uuid or "all"
+		    sourceFilter: object uuid or "all"
 
 	    groupchat
-		    source-filter: group uuid or "all"
+		    sourceFilter: group uuid or "all"
 
 
-    target-type
+    targetType
 	    discordTTS
-		    target-config: serverid@serverchannel
+		    targetConfig: serverid@serverchannel
 	    discord
-		    target-config: serverid@serverchannel
+		    targetConfig: serverid@serverchannel
 	
 	    localchat
-		    target-config: channel (default is 0)
+		    targetConfig: channel (default is 0)
 
 	    avatarchat
-		    target-config: avatar uuid
+		    targetConfig: avatar uuid
 
 	    groupchat
-		    target-config: group uuid
+		    targetConfig: group uuid
 
         http
-            target-config: full url
+            targetConfig: url
 
 
 notes:
