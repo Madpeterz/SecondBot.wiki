@@ -1,11 +1,17 @@
 This is to replace the old broken relay thats currently built into the bot
 
 CustomRelay_X
+
            _asJson="true"
+
            _sourceType="discord"
+
            _sourceFilter="123451231235@12351312321"
+
            _targetType="localchat"
+
            _targetConfig="4"
+
 
 example
 ```
