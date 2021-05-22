@@ -23,9 +23,10 @@ The following are the middle Conditions you can use in a where check
 |{NOT}|Values don't match  |  `` "[avatarname] {NOT} Madpeter Zond"``|
 |{IS_EMPTY}|Value on the left is NULL or ""  |  `` "[avatarname] {IS_EMPTY} false"``|
 |{HAS}|Value on the left contains value on the right  |  `` "[avatarname] {HAS} Linden"``|
-|{MISSING}|Value on the left contains value on the right  |  `` "[avatarname] {MISSING} Lookup"``|
+|{MISSING}|Value on the left does NOT contain value on the right  |  `` "[avatarname] {MISSING} Lookup"``|
 |{IS_UUID}|Value on the appears to be a UUID  |  `` "[avataruuid] {IS_UUID} true"``|
 |{CRON}| Value on the left passes the Cron check  |  `` "/1 * * * * * {CRON} true"``|
+|{LOCKOUT}| UUID on the left lockout status (true if in lockout)  |  `` "[avataruuid] {LOCKOUT} false"``|
 
 ## Cron checks
 *Warning:*
@@ -98,6 +99,18 @@ example
 ``
 IM|||[avataruuid]~#~Hello there [avatarname]
 ``
+
+you can also pass a UUID into the lockout system
+
+``
+lockout=[avataruuid]+240
+``
+this will add the avatars uuid to the lockout DB for 4 mins, good if you want to stop people from getting 
+spammed with group invites 
+
+lockout supports upto 9999 secs
+
+
 
 ## Loading Events from docker
 
