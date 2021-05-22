@@ -109,7 +109,7 @@ lockout=[avataruuid]+240
 this will add the avatars uuid to the lockout DB for 4 mins, 
 good if you want to stop people from getting spammed with group invites 
 
-lockout supports upto 9999 secs
+lockout supports a range from 60 to 9999
 
 
 
