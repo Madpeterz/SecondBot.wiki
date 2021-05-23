@@ -129,28 +129,31 @@ for each event please create the following ENV values
 event X starts at 1 and increases for each new event you wish to add.
 
 ## Example Docker events
+``
+event_1_enabled=true
+event_1_title=inviter
+event_1_monitor=groupUUIDhere
+event_1_on=GuestEntersArea
+event_1_where_1=[BotParcel] {IS} Example
+event_1_where_2=[BotSim] {IS} ExampleSim
+event_1_where_3=[avataruuid] {IS_UUID} true
+event_1_where_4=[AvatarSim] {IS} [BotSim]
+event_1_where_5=[avatarname] {MISSING} lookup
+event_1_where_6=[AvatarParcel] {IS} [BotParcel]
+event_1_where_7=[avataruuid] {LOCKOUT} false
+event_1_where_8=[avataruuid] {NOT_IN_GROUP} groupUUIDhere
+event_1_action_1=GroupInvite|||groupUUIDhere~#~[avataruuid]~#~everyone
+event_1_action_2=lockout=[avataruuid]+240
+``
 
-`event_1_enabled=true`
-`event_1_title=inviter`
-`event_1_monitor=groupUUIDhere`
-`event_1_on=GuestEntersArea`
-`event_1_where_1=[BotParcel] {IS} Example`
-`event_1_where_2=[BotSim] {IS} ExampleSim`
-`event_1_where_3=[avataruuid] {IS_UUID} true`
-`event_1_where_4=[AvatarSim] {IS} [BotSim]`
-`event_1_where_5=[avatarname] {MISSING} lookup`
-`event_1_where_6=[AvatarParcel] {IS} [BotParcel]`
-`event_1_where_7=[avataruuid] {LOCKOUT} false`
-`event_1_where_8=[avataruuid] {NOT_IN_GROUP} groupUUIDhere`
-`event_1_action_1=GroupInvite|||groupUUIDhere~#~[avataruuid]~#~everyone`
-`event_1_action_2=lockout=[avataruuid]+240`
-
-`event_2_enabled=true`
-`event_2_title=inviter`
-`event_2_monitor=groupUUIDhere`
-`event_2_on=GroupMemberJoins`
-`event_2_where_1=[groupuuid] {IS} groupUUIDhere`
-`event_2_action_1=Groupchat|||groupUUIDhere~#~Everyone please welcome [avatarname]`
+``
+event_2_enabled=true
+event_2_title=inviter
+event_2_monitor=groupUUIDhere
+event_2_on=GroupMemberJoins
+event_2_where_1=[groupuuid] {IS} groupUUIDhere
+event_2_action_1=Groupchat|||groupUUIDhere~#~Everyone please welcome [avatarname]
+``
 
 ## Example Json event
 
