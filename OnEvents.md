@@ -84,8 +84,8 @@ when the cron code on the left is vaild for the current time
 |Clock  | a timer every 60 secs | # |
 |GroupMemberJoins   | User joins group| avataruuid, groupuuid, avatarname |
 |GroupMemberLeaves   | User leaves group| avataruuid, groupuuid, avatarname |
-|GuestEntersArea   | Tracker finds new Avatar| avataruuid, AvatarSim, AvatarParcel |
-|GuestLeavesArea   | Tracker loses Avatar| avataruuid |
+|GuestEntersArea   | Tracker finds new Avatar| avataruuid,avatarname AvatarSim, AvatarParcel |
+|GuestLeavesArea   | Tracker loses Avatar| avataruuid,avatarname |
 |ChangeSim   | Bot leaves a sim| oldSim |
 |SimAlertMessage   | Alert message| message |
 |StatusMessage   | Bot status change| connected, sim |
