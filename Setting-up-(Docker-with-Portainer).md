@@ -1,5 +1,3 @@
-# Create a container
-
 ![Create a new container, ](https://picc.io/Yqc4t2X.png)
 
 I personally name it the bots name with "-" where spaces would be but your free to pick what suits you.
