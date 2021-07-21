@@ -93,7 +93,7 @@ when the cron code on the left is vaild for the current time
 
 ## Actions
 
-Any valid command [(See wiki for commands)](https://wiki.magicmadpeter.xyz/files/Commands.html)
+Any valid command [(See wiki for commands)](https://wiki.blackatom.live/files/Commands.html)
 you can pass in arguments
 
 example
