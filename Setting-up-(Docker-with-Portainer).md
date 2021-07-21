@@ -14,7 +14,7 @@ scroll down the page and select "Env" under "Advanced container settings"
 
 ![hello ENV](https://picc.io/AyAmOs7.png)
 
-after that start filling in the ENV values you [Find on the wiki](https://wiki.magicmadpeter.xyz/files/JSON.html) leaving anything else alone.
+after that start filling in the ENV values you [Find on the wiki](https://wiki.blackatom.live/files/JSON.html) leaving anything else alone.
 
 once you think your ready deploy the container and then look at the logs to check for any issues.
 
