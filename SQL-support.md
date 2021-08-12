@@ -1,4 +1,4 @@
-By default the bots should not right anything to disk (unless running in command line mode) 
+By default the bots should not write anything to disk (unless running in command line mode) 
 but this leaves the issue of them forgetting things when they restart (due to update / server reboot)
 
 by setting up a mysql DB and filling in the SQLDB config values you can allow the bot to store and retrieve data.
