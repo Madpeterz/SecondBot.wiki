@@ -60,7 +60,8 @@ To config the relay please use the settings below.
 		    targetConfig: group uuid
 
         http
-            targetConfig: url
+            targetConfig: url@|@endpoint
+                          - example https://blackatom.live/demo.php@|@endpoint
 
 
 notes:
