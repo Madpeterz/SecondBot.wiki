@@ -10,6 +10,6 @@ by setting
 you will be able to connect to the bot via HTTP and use the webUI
 to control the bot!
 
-[Dev server UI](http://webui.magicmadpeter.xyz/)
+[Dev server UI](http://https://webui.blackatom.live/)
 or 
 [Host it yourself](https://github.com/Madpeterz/secondbot_web_folders)
