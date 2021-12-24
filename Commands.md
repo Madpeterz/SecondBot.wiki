@@ -1,2 +1,4 @@
-For a full list of HTTP/IM/Signed commands please see
-https://wiki.blackatom.live/files/Commands.html
+[HTML wiki](https://wiki.blackatom.live/files/Commands.html) [+Docker image](https://hub.docker.com/r/madpeter/secondbot_wiki)
+
+===
+# Commands list
