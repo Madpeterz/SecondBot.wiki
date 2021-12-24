@@ -4,3 +4,4 @@ Host it yourself: [+Docker image](https://hub.docker.com/r/madpeter/secondbot_wi
 
 ---
 # Commands list
+[View on github](https://github.com/Madpeterz/SecondBot/blob/main/commands.md)
