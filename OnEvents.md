@@ -90,6 +90,7 @@ when the cron code on the left is vaild for the current time
 |ChangeSim   | Bot leaves a sim| oldSim |
 |SimAlertMessage   | Alert message| message |
 |StatusMessage   | Bot status change| connected, sim |
+|MoneyEvent   | when the bot sends or gets a payment [added 19/09/2022]| balance, amount, touuid, fromuuid, fromname, toname, transactionid, description |
 
 ## Actions
 
