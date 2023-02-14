@@ -1,6 +1,6 @@
 [Commands Wiki](https://secondbot-wiki.pages.dev/)
 
-[[Web UI](http://webui.vrlife.life/)]
+[[Web UI](http://webui.blackatom.win/)]
 - note: if you running in windows and have HTTP enabled you will want to add HTTP support
 via a command promt with the following command where 8185 is the port you wish to use.
 "netsh http add urlacl url=http://*:8185/ user=Everyone"
