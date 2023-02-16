@@ -132,7 +132,8 @@ event X starts at 1 and increases for each new event you wish to add.
 
 ## Example Docker events
 
-	event_1_enabled=true event_1_title=inviter
+	event_1_enabled=true 
+        event_1_title=inviter
 	event_1_monitor=groupUUIDhere 
 	event_1_on=GuestEntersArea
 	event_1_where_1=[BotParcel] {IS} Example 
