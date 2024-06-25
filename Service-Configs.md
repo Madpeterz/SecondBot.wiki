@@ -136,3 +136,11 @@
 > [X] is a number starting at 1 and can be repeated multiple times example 2_trigger and 3_trigger
 > [Y] is a number for the step in the chain example _2
 
+
+
+### RLV
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | False | Enables RLV object commands (Disables homebound service)
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
