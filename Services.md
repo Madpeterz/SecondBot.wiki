@@ -60,4 +60,12 @@ interact with script dialog boxs with the bot
 ### Custom Commands [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#dialog)
 
 create your own chain of commands that are triggered by one command
+
 ~ Note: Custom commands can not trigger other custom commands.
+
+
+### RLV [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#rlv)
+
+Enable support for RLV to control the bot (requires a relay like a collar to be attached first!)
+
+~ Note Disables Homebound service
