@@ -39,6 +39,7 @@ control discord using the commands service.
 
 ### Interaction 
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#interaction)
+
 Expand what the bot will do with a set trigger like getting a group invite without needing any scripts
 
 
