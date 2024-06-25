@@ -1,0 +1,138 @@
+
+### Basic
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Username | String | Firstname Lastname| Last name is optional if Resident
+| Password | String | passwordHere| yep
+| LoginURI | String | secondlife | other grids need this as a url
+| LogCommands| Bool | false | output commands from Commands service into console
+| DefaultHoverHeight| Float | 0.1 | how high does the bot hover off the ground
+
+
+### DataStore
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| AutoCleanAvatars| Bool| True | Should it forget about avatars its not seen/used after some time
+| AvatarsCleanAfterMins| Int| 10| How long to wait before forgeting and avatar
+| LocalChatHistoryLimit| Int| 150| How many entrys to keep in localchat history
+| GroupChatHistoryLimitPerGroup| Int| 50| How many entrys to keep per group chat
+| ImChatHistoryLimit| Int |50 | How many entrys to keep per IM chat window
+| PrefetchGroupMembers | Bool | False | Should it auto load group membership
+| PrefetchGroupRoles | Bool | False | Shoud it auto load group roles
+| PrefetchEstateBanlist | Bool | True | Shoud it also load estate banlists
+| AutoCleanKeyValueStore | Bool | True | Shoud it auto clean the KeyValue pair store
+| CleanKeyValueStoreAfterMins | Int | 10 | How long should it keep a entry from when it was last accessed
+| CommandHistoryLimit | Int | 30 | How many commands should it keep in the history
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+### Http
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | False | Enable the HTTP service so the bot can take commands via HTTP
+| Port | Int | 80 | What put number is the bot using
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+### Commands
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | True | Enable the commands service
+| AllowFundsCommands | Bool | False | Allow commands that move money from the bot
+| AllowIMcontrol | Bool | False | Allow commands via IM to control the bot
+| SharedSecret| String | ThisIsMySecret| a salt to use when sending signed commands to the bot
+| EnableMasterControls | Bool | False | Should it accept commands from the master without signing
+| MastersCSV | String | Madpeter Zond | A comma split list of avatars to treat as master
+| EnforceTimeWindow | Bool | False | Should the bot force unixtime on signed commands to stop replay attacks
+| TimeWindowSecs | Int | 35 | How long should commands be treated as vaild for (larger windows help stop commands failing due to poor clock sync but increase attack time period)
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+
+### Discord
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | False | Enable the Discord service
+| ServerID | Int| 0| the server id to use as the command and control 
+| ClientToken | String | tokenPlzKThanks | the discord client token used to login
+| AllowDiscordCommands | Bool | False | Allow commands to control Discord
+| InteractionEnabled | Bool | False | Send events from discord to a custom target
+| InteractionCommandName | String | Go | What a message has to start with to trigger the interaction
+| InteractionHttpTarget | String | https://localhost/interaction.php | where should it send the event if HTTP (to disable set to anything without http at the start)
+| InteractionChannelNumber | Int | -1 | What discord text chat channel should the bot be listening to for this
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+### Interaction
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | False | Enable the Interaction service
+| AcceptTeleports | Bool | False | Accept teleports sent to it
+| AcceptGroupInvites | Bool | True | Accept any group invites
+| AcceptInventory | Bool | True | Accept any inventory sent to it
+| AcceptFriendRequests | Bool | True | Accept any friend requests sent to it
+| EnableJsonOutputEvents | Bool | True | Create a json output for events triggered
+| JsonOutputEventsTarget | String | none | where to send the event to http url, avatar UUID, chat channel
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+### Homebound
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | False | Enable the Homebound service
+| HomeSimSlUrl| String | Viserion/46/163/23| Where should it try to be at all times
+| BackupSimSLUrl| String | Sandbox%20Decorus/128/128/27| Where should it be if unable to be at home sim
+| ReturnToHomeSimAfterMins | Int | 1 | How long to wait before trying to go back to the home sim
+| AtHomeSeekLocation| Bool| True | If in the home sim should it try to get to the X,Y,Z
+| AtBackupSeekLocation | Bool | True | if in the backup sim should it try to get to the X,Y,Z
+| AtHomeAutoSitUuid| String | Zero UUID | The UUID of a object to try and auto sit on if in the home sim
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+### Events
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | False | Enable the Homebound service
+| GroupMemberJoins| Bool | True | Enable the trigger when someone joins a group we are in
+| GroupMemberLeaves| Bool | True | Enable the trigger when someone leaves a group we are in
+| GroupMemberEventsGroupUUID | String | Zero UUID| The group UUID to watch
+| GuestEntersArea| Bool | True | Enable the trigger when someone enters the Parcel+Sim we are watching
+| GuestLeavesArea| Bool | True | Enable the trigger when someone leaves the Parcel+Sim we are watching
+| GuestTrackingSimname| String | example | What sim they need to be in to trigger guest enter/leave events
+| GuestTrackingParcelname| String | example | What parcel do they need to be in as well
+| SimAlertMessage| Bool| True | Enable the trigger when we get a service status message (Normaly region restarts)
+| StatusMessage| Bool| True | Enable the trigger when the bots status message updates
+| MoneyEvent| Bool| True | Enable the trigger when the bots funds update
+| ChangeSim| Bool| True | Enable the trigger when the bots changes sim
+| ChangeParcel| Bool| True | Enable the trigger when the bots changes parcel
+| OutputChannel| Int| -1 | a chat channel to output events to
+| OutputIMuuid| String| Zero UUID | an avatar UUID to IM output events to
+| OutputHttpURL| String| NA | a http url to send events to
+| OutputSecret| String| NA | a secret to sign the event so we know its from the bot and not a fake
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+### Dialog
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| RelayChannel | Int | -1 | What chat channel should the bot output dialog events to
+| RelayAvatar| String|Zero UUID | What avatar should the bot output dialog events to
+| RelayObjectOwnerOnly| String |Zero UUID | What owner of the object should the bot filter for
+| RelayHttpurl| String | - | What http url should the bot output dialog events to
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+### Custom Commands
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| count | Int | 1 | How many commands are there?
+| [X]_trigger | String | exitplease | What is the command we are creating where 
+| [X]_args | Int | 0 | How many arguments does this command need
+| [X]_steps | Int | 1 | How many steps does this command have
+| [X_]commands[_Y] | String | Command and args| What should this step do? 
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+
+> [X] is a number starting at 1 and can be repeated multiple times example 2_trigger and 3_trigger
+> [Y] is a number for the step in the chain example _2
+
