@@ -11,6 +11,8 @@ Secondbot is a CommandLine based bot for SecondLife based on libremetaverse
 Note: there is a older version (now marked with tag Legacy) that is no
 longer updated.
 
+### Stuff
+[Services](https://github.com/Madpeterz/SecondBot/wiki/Services)
 
 ### Status
 ---
