@@ -1,25 +1,25 @@
 The "Events" version of the bot is built on "Services" vs the older way that had just a ever expanding single core.
 
-### BotClient [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services)
+### BotClient [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#basic)
 
 the first service that gets setup all other services get their start triggers from this.
 controls logging into the grid.
 
 
-### DataStore [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services)
+### DataStore [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#datastore)
 
 keeps a history of stuff that has been seen / said / done, without having to hit the grid repeatedly
 giving faster results
 
 
-### Http [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services) 
+### Http [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#http) 
 
 * [API example](HttpApiexampleurl)
 
 Allows the bot to accept inbound HTTP connections so you can control the bot from outside of the grid
 
 
-### Commands [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services) 
+### Commands [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#commands) 
 
 * [Commands library](CommandsLiburl)
 * [Demo SL scripts](SLStoreUrl)
@@ -27,7 +27,7 @@ Allows the bot to accept inbound HTTP connections so you can control the bot fro
 Allows the bot to take commands from supported inputs (chat,im,http,discord) and do something in the grid with them.
 
 
-### Discord [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services)
+### Discord [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#discord)
 
 * [Discord setup guide](DiscordSetupUrl)
 
@@ -35,29 +35,29 @@ Gives a interface to control the bot, and chat via local/im/group in the grid fr
 control discord using the commands service.
 
 
-### Interaction [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services)
+### Interaction [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#interaction)
 
 Expand what the bot will do with a set trigger like getting a group invite without needing any scripts
 
 
-### Homebound [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services)
+### Homebound [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#homebound)
 
 Attempts to get the bot to be at a known location and avoid restart events that could take the bot offline
 
 
-### Events [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services) 
+### Events [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#events) 
 
 * [Example Json output](EventsJsonOutputExample)
 
 take some triggers from the grid like Group membership changes and route them to something else
 
 
-### Dialog [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services)
+### Dialog [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#dialog)
 
 interact with script dialog boxs with the bot
 
 
-### Custom Commands [View Config](https://github.com/Madpeterz/SecondBot/wiki/Services)
+### Custom Commands [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#dialog)
 
 create your own chain of commands that are triggered by one command
 ~ Note: Custom commands can not trigger other custom commands.
