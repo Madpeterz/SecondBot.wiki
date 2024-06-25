@@ -15,19 +15,23 @@ giving faster results
 
 
 ### Http
-* [View Config](HttpServiceConfigUrl) [API example](HttpApiexampleurl)
+* [View Config](HttpServiceConfigUrl) 
+* [API example](HttpApiexampleurl)
 
 Allows the bot to accept inbound HTTP connections so you can control the bot from outside of the grid
 
 
 ### Commands 
-* [View Config](CommandsServiceConfigUrl) [Commands library](CommandsLiburl)  [Demo SL scripts](SLStoreUrl)
+* [View Config](CommandsServiceConfigUrl) 
+* [Commands library](CommandsLiburl)
+* [Demo SL scripts](SLStoreUrl)
 
 Allows the bot to take commands from supported inputs (chat,im,http,discord) and do something in the grid with them.
 
 
 ### Discord 
-* [View Config](DiscordServiceConfigUrl) [Discord setup guide](DiscordSetupUrl)
+* [View Config](DiscordServiceConfigUrl)
+* [Discord setup guide](DiscordSetupUrl)
 
 Gives a interface to control the bot, and chat via local/im/group in the grid from Discord, you can also
 control discord using the commands service.
@@ -46,7 +50,8 @@ Attempts to get the bot to be at a known location and avoid restart events that 
 
 
 ### Events
-* [View Config](EventsServiceConfigUrl) [Example Json output](EventsJsonOutputExample)
+* [View Config](EventsServiceConfigUrl) 
+* [Example Json output](EventsJsonOutputExample)
 
 take some triggers from the grid like Group membership changes and route them to something else
 
