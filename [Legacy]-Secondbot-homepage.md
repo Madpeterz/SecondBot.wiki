@@ -1,0 +1,16 @@
+```
+  _____                          _ _           _
+ /  ___|                        | | |         | |
+ \ `--.  ___  ___ ___  _ __   __| | |__   ___ | |_
+  `--. \/ _ \/ __/ _ \| '_ \ / _` | '_ \ / _ \| __|
+ /\__/ /  __/ (_| (_) | | | | (_| | |_) | (_) | |_
+ \____/ \___|\___\___/|_| |_|\__,_|_.__/ \___/ \__|
+```
+# Secondbot
+Secondbot is a CommandLine based bot for SecondLife based on libremetaverse retargeted for .net core.
+
+[madpeter/secondbot on dockerhub](https://hub.docker.com/r/madpeter/secondbot)
+
+### Status
+---
+[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/3765/badge)](https://bestpractices.coreinfrastructure.org/projects/3765)
