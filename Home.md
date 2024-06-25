@@ -7,10 +7,16 @@
  \____/ \___|\___\___/|_| |_|\__,_|_.__/ \___/ \__|
 ```
 # Secondbot
-Secondbot is a CommandLine based bot for SecondLife based on libremetaverse retargeted for .net core.
+Secondbot is a CommandLine based bot for SecondLife based on libremetaverse
+Note: there is a older version (now marked with tag Legacy) that is no
+longer updated.
 
-[madpeter/secondbot on dockerhub](https://hub.docker.com/r/madpeter/secondbot)
 
 ### Status
 ---
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/3765/badge)](https://bestpractices.coreinfrastructure.org/projects/3765)
+
+
+### [View Legacy homepage](https://github.com/Madpeterz/SecondBot/wiki/%5BLegacy%5D-Secondbot-homepage) 
+---
+
