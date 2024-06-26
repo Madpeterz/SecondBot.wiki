@@ -10,7 +10,7 @@ the webUI uses the HTTP interface to control the bot giving you access to
 
 [Docker image ~ Soon]
 
-~ Note: you will need to setup a HTTPs endpoint for the bot to use the cloudflare hosted version, I personaly use
-[Nginx proxy manager](https://nginxproxymanager.com/setup/)
+~ Note: you will need to setup a HTTPs endpoint for the bot to use the cloudflare hosted version, 
+I personaly use [Nginx proxy manager](https://nginxproxymanager.com/setup/)
 
 but there are alot of other options that would give the same result
