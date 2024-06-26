@@ -16,7 +16,7 @@ giving faster results
 
 ### Http 
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#http) 
-* [API example](HttpApiexampleurl)
+* [API example](https://github.com/Madpeterz/SecondBotAPIDemo)
 
 Allows the bot to accept inbound HTTP connections so you can control the bot from outside of the grid
 
