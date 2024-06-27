@@ -24,7 +24,7 @@ Allows the bot to accept inbound HTTP connections so you can control the bot fro
 ### Commands 
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#commands) 
 * [Commands library](CommandsLiburl)
-* [Demo SL scripts](SLStoreUrl)
+* [Demo SL scripts](https://github.com/Madpeterz/SecondBot/wiki/Events-API-%E2%80%90-LSL-example)
 
 Allows the bot to take commands from supported inputs (chat,im,http,discord) and do something in the grid with them.
 
