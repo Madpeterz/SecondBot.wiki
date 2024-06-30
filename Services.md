@@ -68,6 +68,12 @@ interact with script dialog boxs with the bot
 create your own chain of commands that are triggered by one command
 ~ Note: Custom commands can not trigger other custom commands.
 
+### OnEvents 
+* [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#onevents)
+* [View help docs](https://github.com/Madpeterz/SecondBot/wiki/OnEvents-%E2%80%90-Service-docs)
+* [Event maker](soon)
+
+automated bot actions based on triggers
 
 ### RLV 
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#rlv)
