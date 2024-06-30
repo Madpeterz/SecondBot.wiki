@@ -14,7 +14,7 @@ ChangeSim | oldsimname, newsimname | Triggered when the bot changes sim
 BalanceUpdate | funds | Triggered when the bots balance gets a update
 SimAlert | alertmessage | Triggered when the bot gets a sim alert message
 
-## Monitor
+### Monitor
 
 these filter events before getting to the where checks.
 
