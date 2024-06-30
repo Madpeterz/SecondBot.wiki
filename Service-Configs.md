@@ -1,5 +1,6 @@
 
 ### Basic
+- env keyword: basic_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -11,6 +12,7 @@
 
 
 ### DataStore
+- env keyword: datastore_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -28,6 +30,7 @@
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Http
+- env keyword: http_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -36,6 +39,7 @@
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Commands
+- env keyword: commands_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -51,6 +55,7 @@
 
 
 ### Discord
+- env keyword: discord_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -65,6 +70,7 @@
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Interaction
+- env keyword: interaction_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -78,6 +84,7 @@
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Homebound
+- env keyword: homebound_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -91,6 +98,7 @@
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Events
+- env keyword: events_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -114,6 +122,8 @@
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Dialog
+- env keyword: dialogrelay_
+
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | RelayChannel | Int | -1 | What chat channel should the bot output dialog events to
@@ -123,6 +133,7 @@
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Custom Commands
+- env keyword: customcommands_
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
@@ -137,6 +148,25 @@
 > [Y] is a number for the step in the chain example _2
 
 
+### OnEvents
+- env keyword: onevent_
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | Bool | False | Enables OnEvents service
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+| Count | Int | 0 | How many events are there to load
+| Event[X]Enabled | Bool | False | Should we try and load this on event
+| Event[X]Source  | Text | ... | What source should trigger this event
+| Event[X]Monitor | Text | ... | What preevent filter do we use
+| Event[X]ActionCount | Int | 0 | How many actions does this event take
+| Event[X]WhereCount | Int | 0 | How many in event where values do we check are true
+| Event[X]ActionCount | Int | 0 | How many actions does this event take
+| Event[X]Where[Y] | string |  | What are we checking for
+| Event[X]Action[Y] | string |  | What are we doing on this step
+
+> [X] is a number starting at 1 and can be repeated multiple times example 2_trigger and 3_trigger
+> [Y] is a number for the step in the chain example _2
 
 ### RLV
 | Value | Type | Default | Notes |
