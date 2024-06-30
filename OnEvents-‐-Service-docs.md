@@ -112,4 +112,34 @@ adds the magic to the lockout table for 20 mins
 and this would be checked as follows
 magic {LOCKOUT} false
 
+### Examples
+
+#### Talking clock
+```
+"Event1Enabled":"True",
+"Event1Source":"Clock",
+"Event1Monitor":"Any",
+"Event1ActionCount":"1",
+"Event1Action1":"Say|||0~#~it is [clockhour]:[clockmin]"
+```
+
+#### AutoReply
+```
+"Event1Enabled":"True",
+"Event1Source":"AvatarIm",
+"Event1Monitor":"Any",
+"Event1ActionCount":"1",
+"Event1WhereCount":"1",
+"Event1Where1":"[avatarname] {MISSING} lookup",
+"Event1Action1":"IM|||[avataruuid]~#~Hi there [avatarname] I ama  bot",
+```
+
+#### Balance updater
+```
+"Event1Source":"BalanceUpdate",
+"Event1Monitor":"Any",
+"Event1ActionCount":"1",
+"Event1Action1":"Say|||0~#~My Balance is [funds]",
+```
+
 
