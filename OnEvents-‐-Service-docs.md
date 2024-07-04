@@ -142,4 +142,16 @@ magic {LOCKOUT} false
 "Event1Action1":"Say|||0~#~My Balance is [funds]",
 ```
 
+#### Basic greeter with 30min cooldown
+```
+"Event1Enabled":"True",
+"Event1Source":"GuestJoins",
+"Event1Monitor":"SimName=#=ParcelName",
+"Event1WhereCount":"1",
+"Event1Where1":"[avataruuid] {LOCKOUT} false",
+"Event1ActionCount":"2",
+"Event1Action1":"Say|||0~#~hi there [avatarname]",
+"Event1Action2":"lockout=[avataruuid]+30"
+```
+
 
