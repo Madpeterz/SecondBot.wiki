@@ -42,7 +42,8 @@ select logs to watch to watch what the bot is doing
 
 ![image](https://github.com/user-attachments/assets/91d817c7-5d51-45c2-968f-466633dcb8a4)
 
-![image](https://github.com/user-attachments/assets/08b91d00-a477-4e7e-a32f-53a5b285a352)
+![image](https://github.com/user-attachments/assets/04d70545-3b64-48d2-aa67-e7a52f6256bc)
+
 
 
 
