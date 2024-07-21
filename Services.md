@@ -43,6 +43,12 @@ control discord using the commands service.
 Expand what the bot will do with a set trigger like getting a group invite without needing any scripts
 
 
+### Relay
+* [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#relay)
+
+Relay messages the bot gets to somewhere else example discord to local chat
+
+
 ### Homebound 
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#homebound)
 
