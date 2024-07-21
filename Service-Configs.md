@@ -153,6 +153,7 @@
 > This service has 2 config modes [Normal or Short]
 
 > Normal config
+
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | count | Int | 1 | How many relays are there
@@ -160,9 +161,9 @@
 | UseShortEncoder | Bool | False | set to True to use the shorter encoding option
 | [X]_enabled | Bool | True | Enable the [X] Relay
 | [X]_source_type | Text | pick 1 from: avatar,object,localchat,group,discord | Controls what triggers this relay
-| [X]_source_option | Text | ? | see source filters below
+| [X]_source_option | Text | selected filter | see source filters below
 | [X]_target_type | Text | pick 1 from: avatar,localchat,group,http,discord | Controls were the message is sent to
-| [X]_target_option | Text | ? | see target options below
+| [X]_target_option | Text | selected option | see target options below
 
 > Short config
 
