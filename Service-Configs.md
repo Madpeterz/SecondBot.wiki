@@ -148,6 +148,89 @@
 > [Y] is a number for the step in the chain example _2
 
 
+### Relay
+- env keyword: relay_
+> This service has 2 config modes [Normal or Short]
+
+> Normal config
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| count | Int | 1 | How many relays are there
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+| UseShortEncoder | Bool | False | set to True to use the shorter encoding option
+| [X]_enabled | Bool | True | Enable the [X] Relay
+| [X]_source_type | Text | pick 1 from: avatar,object,localchat,group,discord | Controls what triggers this relay
+| [X]_source_option | Text | ? | see source filters below
+| [X]_target_type | Text | pick 1 from: avatar,localchat,group,http,discord | Controls were the message is sent to
+| [X]_target_option | Text | ? | see target options below
+
+> Short config
+
+note while in short config the enabled option defaults to true, to disable it you will need to remove
+the entry
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| count | Int | 1 | How many relays are there
+| HideStatusOutput | Bool | False | Hide this service from the status output system
+| UseShortEncoder | Bool | True | set to Fakse to use the long encoding option
+| [X]_RelayConfig | Text | sType::localchat{}sFilter::system{}tType::avatar{}tConfig::UUID here | sType::[source type]{}sFilter::[source option]{}tType::[target type]{}tConfig::[target option]
+
+
+
+#### Source filters
+
+- source type: avatar
+> Avatar IM messages
+- Filter options: UUID of avatar
+
+- source type: object
+> Object IM messages
+- Filter options: UUID of object
+
+- source type: localchat
+> localchat messages
+- Filter options: avatar,object,system,ownersay or UUID of source
+
+- source type: group
+> Group IM messages
+- Filter options: groupname, groupuuid
+
+- source type: discord
+> Chat messages on a discord text channel
+- filter options: channelid, chatterid
+
+#### target options
+
+- target type: avatar
+> The UUID to send the IM to
+
+- target type: localchat
+> the channel number to talk on (Must be positive or zero)
+
+- target type: group
+> the group UUID to send the message to
+
+- target type: discord
+> serverid|channelid to send the message to
+
+- target type: http
+> the URL to send a post request to
+
+post fields
+```
+token: a SHA1 hash cooked as follows:  "[unixtime]RelayService[botuuid][message][secret]"
+replace [XXX] with the value 
+
+unixtime: the unixtime this post request was created
+
+method: Relay
+action: Service
+botname: the name of the bot
+event: the message
+```
+
+
 ### OnEvents
 - env keyword: onevent_
 
