@@ -51,6 +51,7 @@
 | MastersCSV | String | Madpeter Zond | A comma split list of avatars to treat as master
 | EnforceTimeWindow | Bool | False | Should the bot force unixtime on signed commands to stop replay attacks
 | TimeWindowSecs | Int | 35 | How long should commands be treated as vaild for (larger windows help stop commands failing due to poor clock sync but increase attack time period)
+| AllowServiceControl | Bool | False | Allow commands to control bot services (including config) [excludes commands service]
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 
