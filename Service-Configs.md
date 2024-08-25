@@ -77,10 +77,14 @@
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | Enabled | Bool | False | Enable the Interaction service
-| AcceptTeleports | Bool | False | Accept teleports sent to it
-| AcceptGroupInvites | Bool | True | Accept any group invites
-| AcceptInventory | Bool | True | Accept any inventory sent to it
-| AcceptFriendRequests | Bool | True | Accept any friend requests sent to it
+| AcceptTeleports | Bool | False | Should the bot process Teleport request (includes lures)
+| AcceptGroupInvites | Bool | True | Should the bot process group invite requests
+| AcceptInventory | Bool | True | Should the bot process inventory transfer requests (to the bot)
+| AcceptFriendRequests | Bool | True | Should the bot process friend requests
+| FriendRequestLevel | String | Owner | What level is needed to accept a friend request [Owner,Anyone]
+| InventoryTransferLevel | String | Owner | What level is needed to accept inventory requests [Owner,Friends,Anyone]
+| GroupInviteLevel| String | Owner | What level is needed to accept group invite requests [Owner,Friends,Anyone]
+| TeleportRequestLevel | String | Owner | What level is needed to accept teleport requests [Owner,Friends,Anyone]
 | EnableJsonOutputEvents | Bool | True | Create a json output for events triggered
 | JsonOutputEventsTarget | String | none | where to send the event to http url, avatar UUID, chat channel
 | HideStatusOutput | Bool | False | Hide this service from the status output system
