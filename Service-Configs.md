@@ -284,3 +284,4 @@ event: the message
 | LocalchatRateLimiter | int | 3 | How long to wait before responding to a new local chat message
 | UseModel | string | gpt3 | a model to use gpt3,gpt-3.5-turbo,gpt-4-mini,gpt-4-turbo
 | ChatHistoryMessages | int | 5 | range from 3 to 10, How many messages to keep in the history for processing replys (bigger costs more but helps the bot know whats going on)
+| ChatPrompt | string | respond as if you are a horse that knows its going to the glue factory and you are upset about this fact | How the bot should act
