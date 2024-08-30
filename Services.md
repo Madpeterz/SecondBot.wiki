@@ -87,3 +87,14 @@ automated bot actions based on triggers
 Enable support for RLV to control the bot (requires a relay like a collar to be attached first!)
 based on the RLV core from Radegast (so some stuff might not work)
 ~ Note Disables Homebound service
+
+### ChatGPT
+* [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#chatgpt)
+
+Enable the bot to use ChatGPT to respond to messages (local chat, group chat [limit 1 group], IM)
+
+you will need a to register an account [Open AI platform](https://platform.openai.com/docs/overview) 
+
+some models / request limits require a paid for account [Usage limits](https://platform.openai.com/settings/organization/limits)
+
+You will want to create a org key for the bot [Create api key](https://platform.openai.com/organization/api-keys)
