@@ -259,12 +259,16 @@ event: the message
 > [Y] is a number for the step in the chain example _2
 
 ### RLV
+- env keyword: rlv_
+
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | Enabled | Bool | False | Enables RLV object commands (Disables homebound service)
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### ChatGPT
+- env keyword: chatgpt_
+
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | Enabled | bool | False | Enables the chatGPT service
