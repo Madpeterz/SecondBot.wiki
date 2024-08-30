@@ -264,3 +264,19 @@ event: the message
 | Enabled | Bool | False | Enables RLV object commands (Disables homebound service)
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
+### ChatGPT
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled | bool | False | Enables the chatGPT service
+| ApiKey | string | none | The API key to access chat GPT service
+| OrganizationId | string | none | the org ID (required for new style access) otherwise use none
+| AllowImReplys | bool | False | Should the bot respond via chat GPT to IMs
+| ImReplyFriendsOnly | bool | True | for IM do they have to be on the friends list for the bot
+| ImReplyRateLimiter | int | 3 | How long to wait before reacting to a new IM message (1 to 10) in secs
+| AllowGroupReplys | bool | False | Should the bot respond via chat GPTto group chat
+| GroupReplyForGroup | string | none | The group the bot will resond to with GPT(must be a uuid)
+| GroupReplyRateLimiter | int | 3 | How long to wait before reacting to a new group message (1 to 10) in secs
+| LocalchatReply | bool | False | Should the bot respond vit chat GPT to local chat from avatars
+| LocalchatRateLimiter | int | 3 | How long to wait before responding to a new local chat message
+| UseModel | string | gpt3 | a model to use gpt3,gpt-3.5-turbo,gpt-4-mini,gpt-4-turbo
+| ChatHistoryMessages | int | 5 | range from 3 to 10, How many messages to keep in the history for processing replys (bigger costs more but helps the bot know whats going on)
