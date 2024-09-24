@@ -54,14 +54,6 @@ Relay messages the bot gets to somewhere else example discord to local chat
 
 Attempts to get the bot to be at a known location and avoid restart events that could take the bot offline
 
-
-### Events 
-* [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#events) 
-* [Example Json output](EventsJsonOutputExample)
-
-take some triggers from the grid like Group membership changes and route them to something else
-
-
 ### Dialog 
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#dialog)
 
