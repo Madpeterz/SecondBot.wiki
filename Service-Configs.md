@@ -103,30 +103,6 @@
 | AtHomeAutoSitUuid| String | Zero UUID | The UUID of a object to try and auto sit on if in the home sim
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
-### Events
-- env keyword: events_
-
-| Value | Type | Default | Notes |
-|--|--|--|--|
-| Enabled | Bool | False | Enable the Homebound service
-| GroupMemberJoins| Bool | True | Enable the trigger when someone joins a group we are in
-| GroupMemberLeaves| Bool | True | Enable the trigger when someone leaves a group we are in
-| GroupMemberEventsGroupUUID | String | Zero UUID| The group UUID to watch
-| GuestEntersArea| Bool | True | Enable the trigger when someone enters the Parcel+Sim we are watching
-| GuestLeavesArea| Bool | True | Enable the trigger when someone leaves the Parcel+Sim we are watching
-| GuestTrackingSimname| String | example | What sim they need to be in to trigger guest enter/leave events
-| GuestTrackingParcelname| String | example | What parcel do they need to be in as well
-| SimAlertMessage| Bool| True | Enable the trigger when we get a service status message (Normaly region restarts)
-| StatusMessage| Bool| True | Enable the trigger when the bots status message updates
-| MoneyEvent| Bool| True | Enable the trigger when the bots funds update
-| ChangeSim| Bool| True | Enable the trigger when the bots changes sim
-| ChangeParcel| Bool| True | Enable the trigger when the bots changes parcel
-| OutputChannel| Int| -1 | a chat channel to output events to
-| OutputIMuuid| String| Zero UUID | an avatar UUID to IM output events to
-| OutputHttpURL| String| NA | a http url to send events to
-| OutputSecret| String| NA | a secret to sign the event so we know its from the bot and not a fake
-| HideStatusOutput | Bool | False | Hide this service from the status output system
-
 ### Dialog
 - env keyword: dialogrelay_
 
