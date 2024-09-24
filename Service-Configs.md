@@ -245,6 +245,7 @@ event: the message
 |--|--|--|--|
 | Enabled | Bool | False | Enables OnEvents service
 | HideStatusOutput | Bool | False | Hide this service from the status output system
+| DebugMe | Bool | False | makes the on events system log more to console
 | Count | Int | 0 | How many events are there to load
 | Event[X]Enabled | Bool | False | Should we try and load this on event
 | Event[X]Source  | Text | ... | What source should trigger this event
