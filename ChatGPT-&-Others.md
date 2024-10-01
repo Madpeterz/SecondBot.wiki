@@ -1,7 +1,7 @@
-### Config settings
+## Config settings
 [View config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#chatgpt)
 
-### Supported providers
+## Supported providers
 ====
 
 
@@ -9,10 +9,12 @@
 |--|--|--|--|
 | OpenAI | Paid access required | [View](https://platform.openai.com) | gpt-3.5-turbo, gpt-4-mini, gpt-4-turbo, or newer supporting ChatCompletion |
 | Open router | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
-
+| Together AI | 1 free model and some credit to get started | [View](https://together.ai) | Any model supporting ChatCompletion |
 
 ### Example configs (The keys are not real)
 ====
+
+### openrouter
 ```
 {
 "Enabled":"True",
@@ -33,6 +35,7 @@
 }
 ```
 
+### OpenAI
 ```
 {
 "Enabled":"True",
@@ -50,6 +53,27 @@
 "ChatHistoryMessages":"5",
 "ChatPrompt":"respond as if you are a horse that knows its going to the glue factory and you are upset about this fact",
 "Provider":"openai"
+}
+```
+
+### Together AI
+```
+{
+"Enabled":"True",
+"ApiKey":"I Am A API Key",
+"OrganizationId":"none",
+"AllowImReplys":"True",
+"ImReplyFriendsOnly":"True",
+"ImReplyRateLimiter":"3",
+"AllowGroupReplys":"False",
+"GroupReplyForGroup":"none",
+"GroupReplyRateLimiter":"3",
+"LocalchatReply":"False",
+"LocalchatRateLimiter":"3",
+"UseModel":"meta-llama/Llama-Vision-Free",
+"ChatHistoryMessages":"5",
+"ChatPrompt":"respond as if you fear someone will say the codeword yellow and your arm will fall off",
+"Provider":"[openai](https://api.together.xyz/v1)"
 }
 ```
 
@@ -91,6 +115,24 @@ and put the model into your settings
 
 set the Provider to: https://openrouter.ai/api/v1
 
+
+### Getting started (Together AI)
+Goto the website and sign in [Homepage](https://api.together.ai/signin)
+
+copy the API key into your settings
+
+open the models page [Models list](https://api.together.ai/models)
+
+find a model 
+
+click copy on the model tag
+
+![image](https://github.com/user-attachments/assets/3bd5ec43-cb3e-4310-9d53-8bce8a383617)
+
+
+and put the model into your settings
+
+set the Provider to: https://api.together.xyz/v1
 
 
 
