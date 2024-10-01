@@ -1,8 +1,12 @@
+### Config settings
+[View config] https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#chatgpt
+
 ### Supported providers
 ====
 
+
 | Provider | Access | Website | Models |
-| ==== | ==== | ==== | ==== |
+|--|--|--|--|
 | OpenAI | Paid for (depending on model) | [View](https://platform.openai.com) | gpt-3.5-turbo, gpt-4-mini, gpt-4-turbo, or newer supporting ChatCompletion |
 | Open router | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
 
