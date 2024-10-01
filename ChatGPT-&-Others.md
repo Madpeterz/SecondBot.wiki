@@ -1,9 +1,7 @@
-## Config settings
+# Config settings
 [View config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#chatgpt)
 
-## Supported providers
-====
-
+# Supported providers
 
 | Provider | Access | Website | Models |
 |--|--|--|--|
@@ -11,10 +9,12 @@
 | Open router | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
 | Together AI | 1 free model and some credit to get started | [View](https://together.ai) | Any model supporting ChatCompletion |
 
-### Example configs (The keys are not real)
-====
 
-### openrouter
+***
+
+## openrouter
+
+### Example config
 ```
 {
 "Enabled":"True",
@@ -35,64 +35,7 @@
 }
 ```
 
-### OpenAI
-```
-{
-"Enabled":"True",
-"ApiKey":"I Am A API Key",
-"OrganizationId":"none",
-"AllowImReplys":"True",
-"ImReplyFriendsOnly":"True",
-"ImReplyRateLimiter":"3",
-"AllowGroupReplys":"False",
-"GroupReplyForGroup":"none",
-"GroupReplyRateLimiter":"3",
-"LocalchatReply":"False",
-"LocalchatRateLimiter":"3",
-"UseModel":"gpt-3.5-turbo",
-"ChatHistoryMessages":"5",
-"ChatPrompt":"respond as if you are a horse that knows its going to the glue factory and you are upset about this fact",
-"Provider":"openai"
-}
-```
-
-### Together AI
-```
-{
-"Enabled":"True",
-"ApiKey":"I Am A API Key",
-"OrganizationId":"none",
-"AllowImReplys":"True",
-"ImReplyFriendsOnly":"True",
-"ImReplyRateLimiter":"3",
-"AllowGroupReplys":"False",
-"GroupReplyForGroup":"none",
-"GroupReplyRateLimiter":"3",
-"LocalchatReply":"False",
-"LocalchatRateLimiter":"3",
-"UseModel":"meta-llama/Llama-Vision-Free",
-"ChatHistoryMessages":"5",
-"ChatPrompt":"respond as if you fear someone will say the codeword yellow and your arm will fall off",
-"Provider":"[openai](https://api.together.xyz/v1)"
-}
-```
-
-### Getting started (Open AI)
-you will need a to register an account [Open AI platform](https://platform.openai.com/docs/overview) 
-
-some models / request limits require a paid for account [Usage limits](https://platform.openai.com/settings/organization/limits)
-
-You will want to create a org key for the bot [Create api key](https://platform.openai.com/organization/api-keys)
-
-put the API key into your settings
-
-depending on what models you have access to set the model into the config
-
-set the Provider to: openai
-
-
-
-### Getting started (Openrouter)
+### Getting started
 Goto the website and sign in [Homepage](https://openrouter.ai/)
 
 click on your profile icon (top right) 
@@ -115,8 +58,70 @@ and put the model into your settings
 
 set the Provider to: https://openrouter.ai/api/v1
 
+***
 
-### Getting started (Together AI)
+## OpenAI
+
+### Example config
+```
+{
+"Enabled":"True",
+"ApiKey":"I Am A API Key",
+"OrganizationId":"none",
+"AllowImReplys":"True",
+"ImReplyFriendsOnly":"True",
+"ImReplyRateLimiter":"3",
+"AllowGroupReplys":"False",
+"GroupReplyForGroup":"none",
+"GroupReplyRateLimiter":"3",
+"LocalchatReply":"False",
+"LocalchatRateLimiter":"3",
+"UseModel":"gpt-3.5-turbo",
+"ChatHistoryMessages":"5",
+"ChatPrompt":"respond as if you are a horse that knows its going to the glue factory and you are upset about this fact",
+"Provider":"openai"
+}
+```
+
+### Getting started
+you will need a to register an account [Open AI platform](https://platform.openai.com/docs/overview) 
+
+some models / request limits require a paid for account [Usage limits](https://platform.openai.com/settings/organization/limits)
+
+You will want to create a org key for the bot [Create api key](https://platform.openai.com/organization/api-keys)
+
+put the API key into your settings
+
+depending on what models you have access to set the model into the config
+
+set the Provider to: openai
+
+
+***
+
+## Together AI
+
+### Example config
+```
+{
+"Enabled":"True",
+"ApiKey":"I Am A API Key",
+"OrganizationId":"none",
+"AllowImReplys":"True",
+"ImReplyFriendsOnly":"True",
+"ImReplyRateLimiter":"3",
+"AllowGroupReplys":"False",
+"GroupReplyForGroup":"none",
+"GroupReplyRateLimiter":"3",
+"LocalchatReply":"False",
+"LocalchatRateLimiter":"3",
+"UseModel":"meta-llama/Llama-Vision-Free",
+"ChatHistoryMessages":"5",
+"ChatPrompt":"respond as if you fear someone will say the codeword yellow and your arm will fall off",
+"Provider":"[openai](https://api.together.xyz/v1)"
+}
+```
+### Getting started
 Goto the website and sign in [Homepage](https://api.together.ai/signin)
 
 copy the API key into your settings
