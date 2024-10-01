@@ -1,6 +1,3 @@
-# Config settings
-[View config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#chatgpt)
-
 # Supported providers
 
 | Provider | Access | Website | Models |
