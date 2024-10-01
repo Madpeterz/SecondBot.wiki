@@ -5,7 +5,7 @@
 | [Openrouter](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
 | [OpenAI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) | Paid access required | [View](https://platform.openai.com) | gpt-3.5-turbo, gpt-4-mini, gpt-4-turbo, or newer supporting ChatCompletion |
 | [Together AI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#together-ai) | 1 free model and some credit to get started | [View](https://together.ai) | Any model supporting ChatCompletion |
-| [Arli AI]() | Free for non fine tuned Small/Medium models with paid for access for better | Any model supporting ChatCompletion |
+| [Arli AI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#arliai) | Free for non fine tuned Small/Medium models with paid for access for better | Any model supporting ChatCompletion |
 
 
 ***
