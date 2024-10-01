@@ -69,15 +69,15 @@ set the Provider to: openai
 
 
 ### Getting started (Openrouter)
-Goto the website and sign in
+Goto the website and sign in [Homepage](https://openrouter.ai/)
 
-click on your profile icon (top right)
+click on your profile icon (top right) 
 
-select Keys and create a API key
+select Keys and create a API key [API keys page](https://openrouter.ai/settings/keys)
 
 put the API key into your settings
 
-click Browse from the menu at the top
+click Browse from the menu at the top [Models list](https://openrouter.ai/models)
 
 adjust the price filter to show only free providers for prompt price
 
