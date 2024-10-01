@@ -115,7 +115,7 @@ set the Provider to: openai
 "UseModel":"meta-llama/Llama-Vision-Free",
 "ChatHistoryMessages":"5",
 "ChatPrompt":"respond as if you fear someone will say the codeword yellow and your arm will fall off",
-"Provider":"[openai](https://api.together.xyz/v1)"
+"Provider":"https://api.together.xyz/v1"
 }
 ```
 ### Getting started
