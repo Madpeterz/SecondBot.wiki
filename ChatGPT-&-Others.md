@@ -49,6 +49,47 @@
 }
 ```
 
+### Getting started (Open AI)
+you will need a to register an account [Open AI platform](https://platform.openai.com/docs/overview) 
+
+some models / request limits require a paid for account [Usage limits](https://platform.openai.com/settings/organization/limits)
+
+You will want to create a org key for the bot [Create api key](https://platform.openai.com/organization/api-keys)
+
+put the API key into your settings
+
+depending on what models you have access to set the model into the config
+
+set the Provider to: openai
+
+
+
+### Getting started (Openrouter)
+Goto the website and sign in
+
+click on your profile icon (top right)
+
+select Keys and create a API key
+
+put the API key into your settings
+
+click Browse from the menu at the top
+
+adjust the price filter to show only free providers for prompt price
+
+find a model and test talking to it to see if you like it
+
+click copy on the model tag
+
+![image](https://github.com/user-attachments/assets/41df05fa-ff1a-4f21-ad90-dd6e70efa892)
+
+and put the model into your settings
+
+set the Provider to: https://openrouter.ai/api/v1
+
+
+
+
 
 
 
