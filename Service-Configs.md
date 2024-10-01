@@ -1,10 +1,5 @@
 # ENV config for the bot
 
-```
-If you dont need to change it from the default you can leave it off of the ENV table
-for the bot so you have less to manage.
-```
-
 ### Basic
 - env keyword: basic_
 
