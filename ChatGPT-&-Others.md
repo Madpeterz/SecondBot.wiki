@@ -165,7 +165,7 @@ set the Provider to: https://api.together.xyz/v1
 ### Getting started
 Goto the website and sign up [Homepage](https://www.arliai.com/signup)
 
-click on your profile icon (blue icon of a guy) [https://www.arliai.com/keys]
+click on your profile icon (blue icon of a guy)[https://www.arliai.com/keys]
 
 goto Keys and create a API key
 
