@@ -5,6 +5,7 @@
 | [Openrouter](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
 | [OpenAI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) | Paid access required | [View](https://platform.openai.com) | gpt-3.5-turbo, gpt-4-mini, gpt-4-turbo, or newer supporting ChatCompletion |
 | [Together AI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#together-ai) | 1 free model and some credit to get started | [View](https://together.ai) | Any model supporting ChatCompletion |
+| [Arli AI]() | Free for non fine tuned Small/Medium models with paid for access for better | Any model supporting ChatCompletion |
 
 
 ***
@@ -135,6 +136,54 @@ click copy on the model tag
 and put the model into your settings
 
 set the Provider to: https://api.together.xyz/v1
+
+***
+
+## arliai
+
+### Example config
+```
+{
+"Enabled":"True",
+"ApiKey":"I Am A API Key",
+"OrganizationId":"none",
+"AllowImReplys":"True",
+"ImReplyFriendsOnly":"True",
+"ImReplyRateLimiter":"3",
+"AllowGroupReplys":"False",
+"GroupReplyForGroup":"none",
+"GroupReplyRateLimiter":"3",
+"LocalchatReply":"False",
+"LocalchatRateLimiter":"3",
+"UseModel":"Mistral-Nemo-12B-Instruct-2407",
+"ChatHistoryMessages":"5",
+"ChatPrompt":"respond as helpful as you can as if you where a hyper active 20 year old college dropout ex cheerleader",
+"Provider":"https://api.arliai.com/v1"
+}
+```
+
+### Getting started
+Goto the website and sign up [Homepage](https://www.arliai.com/signup)
+
+click on your profile icon (blue icon of a guy) [https://www.arliai.com/keys]
+
+goto Keys and create a API key
+
+![image](https://github.com/user-attachments/assets/a7227910-6537-471a-9af3-3551ee7a15f6)
+
+put the API key into your settings
+
+click on models and look for small/mid models with no fine tuning [View models](https://www.arliai.com/models)
+
+Highlight and copy the model name
+
+![image](https://github.com/user-attachments/assets/4cbdc02e-ae3b-4750-a2b7-452cbc482a84)
+
+and put the model into your settings
+
+set the Provider to: https://api.arliai.com/v1
+
+***
 
 
 
