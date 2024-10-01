@@ -291,3 +291,4 @@ event: the message
 | ChatPrompt | string | respond as if you are a horse that knows its going to the glue factory and you are upset about this fact | How the bot should act
 | ChatHistoryTimeout | int | 15 | How long to keep chat in history for replys used by AI (in mins) 
 | Provider | string | openai | What provider to use for the AI see [Chat GPT help docs](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others)
+| ShowDebug | Bool | false | Show error messages in console for chat AI
