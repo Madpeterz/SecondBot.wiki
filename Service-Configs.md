@@ -291,7 +291,8 @@ event: the message
 | GroupReplyRateLimiter | int | 3 | How long to wait before reacting to a new group message (1 to 10) in secs
 | LocalchatReply | bool | False | Should the bot respond vit chat GPT to local chat from avatars
 | LocalchatRateLimiter | int | 3 | How long to wait before responding to a new local chat message
-| UseModel | string | gpt3 | a model to use gpt3,gpt-3.5-turbo,gpt-4-mini,gpt-4-turbo
+| UseModel | string | gpt-3.5-turbo | see [Chat GPT help docs](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others)
 | ChatHistoryMessages | int | 5 | range from 3 to 10, How many messages to keep in the history for processing replys (bigger costs more but helps the bot know whats going on)
 | ChatPrompt | string | respond as if you are a horse that knows its going to the glue factory and you are upset about this fact | How the bot should act
 | ChatHistoryTimeout | int | 15 | How long to keep chat in history for replys used by AI (in mins) 
+| Provider | string | openai | What provider to use for the AI see [Chat GPT help docs](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others)
