@@ -1,3 +1,9 @@
+# ENV config for the bot
+
+```
+If you dont need to change it from the default you can leave it off of the ENV table
+for the bot so you have less to manage.
+```
 
 ### Basic
 - env keyword: basic_
@@ -7,7 +13,7 @@
 | Username | String | Firstname Lastname| Last name is optional if Resident
 | Password | String | passwordHere| yep
 | LoginURI | String | secondlife | other grids need this as a url
-| LogCommands| Bool | false | output commands from Commands service into console
+| LogCommands| Bool | true | output commands from Commands service into console
 | DefaultHoverHeight| Float | 0.1 | how high does the bot hover off the ground
 
 
@@ -61,7 +67,6 @@
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | Enabled | Bool | False | Enable the HTTP service so the bot can take commands via HTTP
-| Port | Int | 80 | What put number is the bot using
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Commands
@@ -71,9 +76,10 @@
 |--|--|--|--|
 | Enabled | Bool | True | Enable the commands service
 | AllowFundsCommands | Bool | False | Allow commands that move money from the bot
-| AllowIMcontrol | Bool | False | Allow commands via IM to control the bot
+| AllowIMcontrol | Bool | True | Allow commands via IM to control the bot
 | SharedSecret| String | ThisIsMySecret| a salt to use when sending signed commands to the bot
-| EnableMasterControls | Bool | False | Should it accept commands from the master without signing
+| EnableMasterControls | Bool | True | Should it accept commands from the master without signing
+| ObjectMasterOptout | Bool | False | Should it accept commands owned by objects as if they are from the owner themselfs without signing
 | MastersCSV | String | Madpeter Zond | A comma split list of avatars to treat as master
 | EnforceTimeWindow | Bool | False | Should the bot force unixtime on signed commands to stop replay attacks
 | TimeWindowSecs | Int | 35 | How long should commands be treated as vaild for (larger windows help stop commands failing due to poor clock sync but increase attack time period)
@@ -102,8 +108,8 @@
 
 | Value | Type | Default | Notes |
 |--|--|--|--|
-| Enabled | Bool | False | Enable the Interaction service
-| AcceptTeleports | Bool | False | Should the bot process Teleport request (includes lures)
+| Enabled | Bool | True | Enable the Interaction service
+| AcceptTeleports | Bool | True | Should the bot process Teleport request (includes lures)
 | AcceptGroupInvites | Bool | True | Should the bot process group invite requests
 | AcceptInventory | Bool | True | Should the bot process inventory transfer requests (to the bot)
 | AcceptFriendRequests | Bool | True | Should the bot process friend requests
@@ -111,7 +117,7 @@
 | InventoryTransferLevel | String | Owner | What level is needed to accept inventory requests [Owner,Friends,Anyone]
 | GroupInviteLevel| String | Owner | What level is needed to accept group invite requests [Owner,Friends,Anyone]
 | TeleportRequestLevel | String | Owner | What level is needed to accept teleport requests [Owner,Friends,Anyone]
-| EnableJsonOutputEvents | Bool | True | Create a json output for events triggered
+| EnableJsonOutputEvents | Bool | False | Create a json output for events triggered
 | JsonOutputEventsTarget | String | none | where to send the event to http url, avatar UUID, chat channel
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
@@ -288,3 +294,4 @@ event: the message
 | UseModel | string | gpt3 | a model to use gpt3,gpt-3.5-turbo,gpt-4-mini,gpt-4-turbo
 | ChatHistoryMessages | int | 5 | range from 3 to 10, How many messages to keep in the history for processing replys (bigger costs more but helps the bot know whats going on)
 | ChatPrompt | string | respond as if you are a horse that knows its going to the glue factory and you are upset about this fact | How the bot should act
+| ChatHistoryTimeout | int | 15 | How long to keep chat in history for replys used by AI (in mins) 
