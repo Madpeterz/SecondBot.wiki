@@ -5,9 +5,9 @@
 
 | Provider | Access | Website | Models |
 |--|--|--|--|
-| OpenAI | Paid access required | [View](https://platform.openai.com) | gpt-3.5-turbo, gpt-4-mini, gpt-4-turbo, or newer supporting ChatCompletion |
-| Open router | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
-| Together AI | 1 free model and some credit to get started | [View](https://together.ai) | Any model supporting ChatCompletion |
+| [Openrouter](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
+| [OpenAI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) | Paid access required | [View](https://platform.openai.com) | gpt-3.5-turbo, gpt-4-mini, gpt-4-turbo, or newer supporting ChatCompletion |
+| [Together AI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#together-ai) | 1 free model and some credit to get started | [View](https://together.ai) | Any model supporting ChatCompletion |
 
 
 ***
