@@ -76,6 +76,7 @@
 | EnableMasterControls | Bool | True | Should it accept commands from the master without signing
 | ObjectMasterOptout | Bool | False | Should it accept commands owned by objects as if they are from the owner themselfs without signing
 | MastersCSV | String | Madpeter Zond | A comma split list of avatars to treat as master
+| CheckDotNames | Bool | False | should master names be checked in the dot format as well? eg "madpeter.zond" as well as "Madpeter Zond"
 | EnforceTimeWindow | Bool | False | Should the bot force unixtime on signed commands to stop replay attacks
 | TimeWindowSecs | Int | 35 | How long should commands be treated as vaild for (larger windows help stop commands failing due to poor clock sync but increase attack time period)
 | AllowServiceControl | Bool | False | Allow commands to control bot services (including config) [excludes commands service]
