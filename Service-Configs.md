@@ -277,6 +277,7 @@ event: the message
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | Enabled | bool | False | Enables the chatGPT service
+| CustomName | string | <!FIRSTNAME!> | changes the bots name by default is uses the secondlife firstname
 | ApiKey | string | none | The API key to access chat GPT service
 | OrganizationId | string | none | the org ID (required for new style access) otherwise use none
 | AllowImReplys | bool | False | Should the bot respond via chat GPT to IMs
