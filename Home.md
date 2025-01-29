@@ -15,7 +15,7 @@ longer updated.
 [Services](https://github.com/Madpeterz/SecondBot/wiki/Services)
 
 ### Commands
-for a full list of built in [See wiki](https://wiki.blackatom.win)
+for a full list of built in [commands (See wiki)](https://wiki.blackatom.win)
 
 commands follow this pattern
 
