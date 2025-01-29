@@ -277,6 +277,7 @@ event: the message
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | Enabled | bool | False | Enables the chatGPT service
+| FakeTypeDelay | bool | True | Plays a typing animation for local chat replys and adds a delay to replys of messages
 | CustomName | string | <!FIRSTNAME!> | changes the bots name by default is uses the secondlife firstname
 | ApiKey | string | none | The API key to access chat GPT service
 | OrganizationId | string | none | the org ID (required for new style access) otherwise use none
@@ -293,4 +294,14 @@ event: the message
 | ChatPrompt | string | respond as if you are a horse that knows its going to the glue factory and you are upset about this fact | How the bot should act
 | ChatHistoryTimeout | int | 15 | How long to keep chat in history for replys used by AI (in mins) 
 | Provider | string | openai | What provider to use for the AI see [Chat GPT help docs](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others)
+| UseRedis | Bool | false | On startup fill the bots messages from redis, and then push updates to it aswell, helps the bot not forget when restarted
+| RedisSource | string | 127.0.0.1:6379 | the ip and port to connect to for redis
+| RedisPrefix | string | sbot | The prefix to add for data stored in redis, you should change this for each bot so they dont see each others messages and get weird
+| RedisLocalchat | bool | false | disables the in bot memory ChatHistoryMessages for local chat, and does calls to redis for history
+| RedisGroupchat | bool | false | disables the in bot memory ChatHistoryMessages for group chats, and does calls to redis for history
+| RedisImchat | bool | true | disables the in bot memory ChatHistoryMessages for Im chats, and does calls to redis for the history
+| RedisMaxageMins | int | 120 | the max age of a message to be kept for older messages are dropped and redis will auto cleanup as well
+| RedisCountLocal | int | 60 | the max number of messages from local chat to store in redis
+| RedisCountGroup | int | 60 | the max number of messages from each group chat to store in redis
+| RedisCountIm | int | 60 | the max number of message from each im chat to store in redis
 | ShowDebug | Bool | false | Show error messages in console for chat AI
