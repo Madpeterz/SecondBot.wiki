@@ -14,6 +14,20 @@ longer updated.
 ### Stuff
 [Services](https://github.com/Madpeterz/SecondBot/wiki/Services)
 
+### Commands
+for a full list of built in [See wiki](https://wiki.blackatom.win)
+
+commands follow this pattern
+
+Commandname|||Args split with ~#~
+
+for example
+
+```
+Say|||0~#~Hello
+Say|||0~#~world
+```
+
 ### Status
 ---
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/3765/badge)](https://bestpractices.coreinfrastructure.org/projects/3765)
