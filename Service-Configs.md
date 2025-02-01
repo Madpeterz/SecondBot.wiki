@@ -115,6 +115,7 @@
 | TeleportRequestLevel | String | Owner | What level is needed to accept teleport requests [Owner,Friends,Anyone]
 | EnableJsonOutputEvents | Bool | False | Create a json output for events triggered
 | JsonOutputEventsTarget | String | none | where to send the event to http url, avatar UUID, chat channel
+| EnableDebug | Bool | False | Send debug info to bot console - good for working out what you did wrong
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Homebound
