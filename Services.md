@@ -82,7 +82,7 @@ based on the RLV core from Radegast (so some stuff might not work)
 
 ### ChatGPT
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#chatgpt)
-* [Help docs](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others)
+* [Help docs](https://github.com/Madpeterz/SecondBot/wiki/Chat-AI-support-%5BChatGPT-ect%5D)
 
 Enable the bot to use a ML system to respond to messages (local chat, group chat [limit 1 group], IM)
 
