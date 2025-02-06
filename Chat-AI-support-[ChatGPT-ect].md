@@ -1,12 +1,53 @@
 # Supported providers
 
-| Provider | Access | Website | Models |
-|--|--|--|--|
-| [Openrouter](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) | Some free and paid for | [View](https://openrouter.ai/) | Any model supporting ChatCompletion | 
-| [OpenAI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) | Paid access required | [View](https://platform.openai.com) | gpt-3.5-turbo, gpt-4-mini, gpt-4-turbo, or newer supporting ChatCompletion |
-| [Together AI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#together-ai) | 1 free model and some credit to get started | [View](https://together.ai) | Any model supporting ChatCompletion |
-| [Arli AI](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#arliai) | Free for non fine tuned Small/Medium models with paid for access for better | [View](https://www.arliai.com/) |  Any model supporting ChatCompletion |
+🥇 list is not in any form of ranked order and if I could i would randomize it 
 
+| Provider | Access |  Quick start |
+|--|--|--|--|
+| [openrouter](https://openrouter.ai/) | Some free and paid for | [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) |
+
+| [openai](https://platform.openai.com) | Paid access required |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) |
+
+| [together](https://together.ai) | 1 free model and some credit to get started |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#together-ai) |
+
+| [arliai](https://www.arliai.com/) | Free for non fine tuned Small/Medium models with paid for access for better |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#arliai) 
+
+| [Groq](groq.com) | Free with rate limits and paid options | [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#groq) 
+
+
+***
+
+## groq
+
+### Example config
+```
+{
+"UseModel":"gemma2-9b-it",
+"ChatPrompt":"respond as if this is the 10th time someone has asked this today",
+"Provider":"https://api.groq.com/openai/v1"
+}
+```
+
+### Getting started
+Goto the website and sign in [Homepage](https://console.groq.com/login)
+
+click on your profile icon (top right) 
+
+click on API Keys [API keys page](https://console.groq.com/keys)
+
+put the API key into your settings
+
+visit the models page [Models list](https://console.groq.com/docs/models)
+
+adjust the price filter to show only free providers for prompt price
+
+find a model and test talking to it to see if you like it
+
+click copy on the model tag
+
+and put the model into your settings
+
+set the Provider to: https://openrouter.ai/api/v1
 
 ***
 
@@ -15,19 +56,7 @@
 ### Example config
 ```
 {
-"Enabled":"True",
-"ApiKey":"I Am A API Key",
-"OrganizationId":"none",
-"AllowImReplys":"True",
-"ImReplyFriendsOnly":"True",
-"ImReplyRateLimiter":"3",
-"AllowGroupReplys":"False",
-"GroupReplyForGroup":"none",
-"GroupReplyRateLimiter":"3",
-"LocalchatReply":"False",
-"LocalchatRateLimiter":"3",
 "UseModel":"meta-llama/llama-3.1-8b-instruct:free",
-"ChatHistoryMessages":"5",
 "ChatPrompt":"respond as if you know what will happen in the next 5 days",
 "Provider":"https://openrouter.ai/api/v1"
 }
@@ -63,19 +92,7 @@ set the Provider to: https://openrouter.ai/api/v1
 ### Example config
 ```
 {
-"Enabled":"True",
-"ApiKey":"I Am A API Key",
-"OrganizationId":"none",
-"AllowImReplys":"True",
-"ImReplyFriendsOnly":"True",
-"ImReplyRateLimiter":"3",
-"AllowGroupReplys":"False",
-"GroupReplyForGroup":"none",
-"GroupReplyRateLimiter":"3",
-"LocalchatReply":"False",
-"LocalchatRateLimiter":"3",
 "UseModel":"gpt-3.5-turbo",
-"ChatHistoryMessages":"5",
 "ChatPrompt":"respond as if you are a horse that knows its going to the glue factory and you are upset about this fact",
 "Provider":"openai"
 }
@@ -102,19 +119,7 @@ set the Provider to: openai
 ### Example config
 ```
 {
-"Enabled":"True",
-"ApiKey":"I Am A API Key",
-"OrganizationId":"none",
-"AllowImReplys":"True",
-"ImReplyFriendsOnly":"True",
-"ImReplyRateLimiter":"3",
-"AllowGroupReplys":"False",
-"GroupReplyForGroup":"none",
-"GroupReplyRateLimiter":"3",
-"LocalchatReply":"False",
-"LocalchatRateLimiter":"3",
 "UseModel":"meta-llama/Llama-Vision-Free",
-"ChatHistoryMessages":"5",
 "ChatPrompt":"respond as if you fear someone will say the codeword yellow and your arm will fall off",
 "Provider":"https://api.together.xyz/v1"
 }
@@ -144,19 +149,7 @@ set the Provider to: https://api.together.xyz/v1
 ### Example config
 ```
 {
-"Enabled":"True",
-"ApiKey":"I Am A API Key",
-"OrganizationId":"none",
-"AllowImReplys":"True",
-"ImReplyFriendsOnly":"True",
-"ImReplyRateLimiter":"3",
-"AllowGroupReplys":"False",
-"GroupReplyForGroup":"none",
-"GroupReplyRateLimiter":"3",
-"LocalchatReply":"False",
-"LocalchatRateLimiter":"3",
 "UseModel":"Mistral-Nemo-12B-Instruct-2407",
-"ChatHistoryMessages":"5",
 "ChatPrompt":"respond as helpful as you can as if you where a hyper active 20 year old college dropout ex cheerleader",
 "Provider":"https://api.arliai.com/v1"
 }
