@@ -35,15 +35,11 @@ put the API key into your settings
 
 visit the models page [Models list](https://console.groq.com/docs/models)
 
-adjust the price filter to show only free providers for prompt price
-
 find a model and test talking to it to see if you like it
-
-click copy on the model tag
 
 and put the model into your settings
 
-set the Provider to: https://openrouter.ai/api/v1
+set the Provider to: https://api.groq.com/openai/v1
 
 ***
 
