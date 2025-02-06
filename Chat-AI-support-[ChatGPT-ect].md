@@ -3,7 +3,7 @@
 🥇 list is not in any form of ranked order and if I could i would randomize it 
 
 | Provider | Access |  Quick start |
-|--|--|--|--|
+|--|--|--|
 | [openrouter](https://openrouter.ai/) | Some free and paid for | [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) |
 
 | [openai](https://platform.openai.com) | Paid access required |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) |
@@ -135,9 +135,6 @@ find a model
 
 click copy on the model tag
 
-![image](https://github.com/user-attachments/assets/3bd5ec43-cb3e-4310-9d53-8bce8a383617)
-
-
 and put the model into your settings
 
 set the Provider to: https://api.together.xyz/v1
@@ -162,15 +159,11 @@ click on your profile icon [blue icon of a guy](https://www.arliai.com/keys)
 
 goto Keys and create a API key
 
-![image](https://github.com/user-attachments/assets/a7227910-6537-471a-9af3-3551ee7a15f6)
-
 put the API key into your settings
 
 click on models and look for small/mid models with no fine tuning [View models](https://www.arliai.com/models)
 
 Highlight and copy the model name
-
-![image](https://github.com/user-attachments/assets/4cbdc02e-ae3b-4750-a2b7-452cbc482a84)
 
 and put the model into your settings
 
