@@ -4,11 +4,11 @@
 
 | Provider | Access |  Quick start |
 |--|--|--|
-| [openrouter](https://openrouter.ai/) | Some free and paid for | [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) |
+| [openrouter](https://openrouter.ai/) | Some free and paid for | [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openrouter) 
 
-| [openai](https://platform.openai.com) | Paid access required |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) |
+| [openai](https://platform.openai.com) | Paid access required |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#openai) 
 
-| [together](https://together.ai) | 1 free model and some credit to get started |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#together-ai) |
+| [together](https://together.ai) | 1 free model and some credit to get started |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#together-ai) 
 
 | [arliai](https://www.arliai.com/) | Free for non fine tuned Small/Medium models with paid for access for better |  [View](https://github.com/Madpeterz/SecondBot/wiki/ChatGPT-&-Others#arliai) 
 
