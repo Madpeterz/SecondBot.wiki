@@ -90,6 +90,7 @@ Enable the bot to use a ML system to respond to messages (local chat, group chat
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#smtp)
 
 Enable the bot to send emails for alerts, logins, command replys and via commands
+
 _requires a vaild SMTP connection_
 
 
