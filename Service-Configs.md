@@ -307,7 +307,7 @@ event: the message
 | RedisCountIm | int | 60 | the max number of message from each im chat to store in redis
 | ShowDebug | Bool | false | Show error messages in console for chat AI
 
-### Basic
+### Smtp
 - env keyword: smtp_
 
 | Value | Type | Default | Notes |
