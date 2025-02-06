@@ -71,8 +71,6 @@ find a model and test talking to it to see if you like it
 
 click copy on the model tag
 
-![image](https://github.com/user-attachments/assets/41df05fa-ff1a-4f21-ad90-dd6e70efa892)
-
 and put the model into your settings
 
 set the Provider to: https://openrouter.ai/api/v1
