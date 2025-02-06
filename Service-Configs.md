@@ -306,3 +306,24 @@ event: the message
 | RedisCountGroup | int | 60 | the max number of messages from each group chat to store in redis
 | RedisCountIm | int | 60 | the max number of message from each im chat to store in redis
 | ShowDebug | Bool | false | Show error messages in console for chat AI
+
+### Basic
+- env keyword: smtp_
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled| Bool | False | allow the bot to access the smtp service
+| AllowEmailAsReplyTarget | Bool | False | allows the bot send replys to emails via smart reply
+| AllowCommandSendMail | Bool | False | allows the bot to send emails via commands
+| UseAllowedRecivers | Bool | False | if true forces the to address to match a entry in the CSV
+| AllowedReciversCSV | String | none | how high does the bot hover off the ground
+| AllowSendAlertStatus | Bool | False | allow the bot to send alert message to the SendAlertsAndLoginsTo email
+| AllowSendLoginNotice | Bool | False | allow the bot to send login messages to the SendAlertsAndLoginsTo email
+| MailReplyAddress | String | me@myemail.tld | the email address that should show as the reply to address
+| Port | Int | 587 | the port for the smtp server
+| Host | String | smtp.mail.example | the smtp host
+| useSSL | Bool | False | use SSL for the smtp client (not supported on all hosts)
+| User | String | me@email.addr.tld | the username for the smtp auth
+| Token | String | none | the auth token (maybe password) for the smtp auth (if none auth is skipped)
+| SendAlertsAndLoginsTo | String | me@somewhere.tld | the email address to send alerts and login messages to
+| HideStatusOutput | Bool | False | show updates in the status page
