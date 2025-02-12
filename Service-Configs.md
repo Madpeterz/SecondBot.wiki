@@ -28,6 +28,7 @@
 | AutoCleanKeyValueStore | Bool | True | Shoud it auto clean the KeyValue pair store
 | CleanKeyValueStoreAfterMins | Int | 10 | How long should it keep a entry from when it was last accessed
 | CommandHistoryLimit | Int | 30 | How many commands should it keep in the history
+| CommandHistoryLogResults | Bool | False | Also log the results from the command
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Events
