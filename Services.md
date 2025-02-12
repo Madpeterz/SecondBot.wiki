@@ -28,6 +28,37 @@ Allows the bot to accept inbound HTTP connections so you can control the bot fro
 
 Allows the bot to take commands from supported inputs (chat,im,http,discord) and do something in the grid with them.
 
+chat based commands i.e IM,discord,localchat (if enabled) follow this formatting
+
+```
+command|||arg[~#~arg](#|#reply_target)(@@@sha1 hash of command)(;|;unixtime of command)
+```
+
+the parts in (  ) are totaly option if needed based on your setup
+the parts in [  ] are repeatable
+
+example
+
+```
+Say|||0~#~Hello world
+```
+or
+```
+Say|||0~#~What is going on?@@@52418c2e69c12cac93f0d1...
+```
+
+the hash check is made up as follows
+
+1. command
+2. then the args joined by the split char
+3. then the current unixtime (if enabled)
+4. the bots command secret
+
+example
+```
+Say0~#~Hello World1739391779ThisisSecret
+```
+
 
 ### Discord 
 * [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#discord)
