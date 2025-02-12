@@ -28,7 +28,6 @@
 | AutoCleanKeyValueStore | Bool | True | Shoud it auto clean the KeyValue pair store
 | CleanKeyValueStoreAfterMins | Int | 10 | How long should it keep a entry from when it was last accessed
 | CommandHistoryLimit | Int | 30 | How many commands should it keep in the history
-| CommandHistoryLogResults | Bool | False | Also log the results from the command
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Events
@@ -81,6 +80,7 @@
 | EnforceTimeWindow | Bool | False | Should the bot force unixtime on signed commands to stop replay attacks
 | TimeWindowSecs | Int | 35 | How long should commands be treated as vaild for (larger windows help stop commands failing due to poor clock sync but increase attack time period)
 | AllowServiceControl | Bool | False | Allow commands to control bot services (including config) [excludes commands service]
+| CommandHistoryLogResults | Bool | False | Also log the results from the command, if false results are replaced with a empty string
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 
