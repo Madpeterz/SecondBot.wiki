@@ -329,3 +329,21 @@ event: the message
 | Token | String | none | the auth token (maybe password) for the smtp auth (if none auth is skipped)
 | SendAlertsAndLoginsTo | String | me@somewhere.tld | the email address to send alerts and login messages to
 | HideStatusOutput | Bool | False | show updates in the status page
+
+### Rabbit
+- env keyword: rabbit_
+
+| Value | Type | Default | Notes |
+|--|--|--|--|
+| Enabled| Bool | False | Should we even try and use this
+| HideStatusOutput | Bool | False | show updates in the status page
+| HostIP | String | 127.0.0.1 | what is the IP for the rabbitMQ server
+| HostPort | Int | 5672 | what port number is it one
+| HostUsername | String | guest | what username can we connect with
+| HostPassword | String | guest | what password do we use
+| NotecardQueue| String | notecards | What is the name of the Q for notecards
+| NotecardQueue| String | notecards | What is the name of the Q for notecards
+| ImQueue | String | ims | What is the name of the Q for instant messages
+| CommandQueue | String | commands | What is the name of the Q for commands
+| GroupImQueue | String | groupims | What is the name of the Q for group chat messagess
+| LogDebug | Bool | false | Should debug logging be enabled (good if your setting it up)
