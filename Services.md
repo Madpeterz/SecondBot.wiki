@@ -21,7 +21,7 @@ giving faster results
 Allows the bot to accept inbound HTTP connections so you can control the bot from outside of the grid
 
 ### RabbitMQ
-* [View Config](link soon)
+* [View Config](https://github.com/Madpeterz/SecondBot/wiki/Service-Configs#rabbit)
 * [About](https://github.com/Madpeterz/SecondBot/wiki/Message-Q)
 
 ### Commands 
