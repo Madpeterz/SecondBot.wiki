@@ -11,10 +11,14 @@ these keep a live socket connection to the rabbit server allowing super fast int
 ## Json Message Formats
 IM: 
 ```{"UUID":"X","message":"X"}```
+
 Group IM: 
 ```{"UUID":"X","message":"X"}```
+
 Command:
 ```{"CommandName":"Say","commandArgs":["0","Hello world"]}```
+
 Notecard:
 ```{"Name":"X","Subject":"X","Content":"X","UUID":"X"}```
+
 
