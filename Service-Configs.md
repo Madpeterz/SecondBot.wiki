@@ -228,12 +228,11 @@ the entry
 - target type: discord
 > serverid|channelid to send the message to
 
-- target type: http
-> the URL to send a post request to
-
--target type: rabbit
+- target type: rabbit
 > the Q to send the message to
 
+- target type: http
+> the URL to send a post request to
 post fields
 ```
 token: a SHA1 hash cooked as follows:  "[unixtime]RelayService[botuuid][message][secret]"
