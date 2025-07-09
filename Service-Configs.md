@@ -178,6 +178,7 @@
 | [X]_source_option | Text | selected filter | see source filters below
 | [X]_target_type | Text | pick 1 from: avatar,localchat,group,http,discord,rabbit | Controls were the message is sent to
 | [X]_target_option | Text | selected option | see target options below
+| [X]_extended | Bool | use the extended json reply | you might want it I dont know.
 
 > Short config
 
