@@ -11,7 +11,9 @@ commands can also be sent to the bot in json format
 ```
 
 as a IM or 
+
 via the HTTP interface on /json via the Post method
+
 containing the json object in the body
 
 the discord commands interface already support json format with no changes needed
