@@ -175,7 +175,7 @@
 | [X]_enabled | Bool | True | Enable the [X] Relay
 | [X]_source_type | Text | pick 1 from: avatar,object,localchat,group,discord | Controls what triggers this relay
 | [X]_source_option | Text | selected filter | see source filters below
-| [X]_target_type | Text | pick 1 from: avatar,localchat,group,http,discord | Controls were the message is sent to
+| [X]_target_type | Text | pick 1 from: avatar,localchat,group,http,discord,rabbit | Controls were the message is sent to
 | [X]_target_option | Text | selected option | see target options below
 
 > Short config
@@ -230,6 +230,9 @@ the entry
 
 - target type: http
 > the URL to send a post request to
+
+-target type: rabbit
+> the Q to send the message to
 
 post fields
 ```
