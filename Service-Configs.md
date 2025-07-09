@@ -62,6 +62,7 @@
 | Value | Type | Default | Notes |
 |--|--|--|--|
 | Enabled | Bool | False | Enable the HTTP service so the bot can take commands via HTTP
+| DisableCommandValidation | Bool | False | Skip command interface hashing validation checks
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 ### Commands
