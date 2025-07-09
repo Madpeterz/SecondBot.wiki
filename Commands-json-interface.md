@@ -14,4 +14,5 @@ as a IM or via the HTTP interface on /api/Json
 with the post value "api" containing the json object
 
 the discord commands interface already support json format with no changes needed
+
 the rabbit interface expects it to be formatted as per the docs so does not support this json format.
