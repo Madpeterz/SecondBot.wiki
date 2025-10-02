@@ -23,6 +23,7 @@
 | GroupChatHistoryLimitPerGroup| Int| 50| How many entrys to keep per group chat
 | ImChatHistoryLimit| Int |50 | How many entrys to keep per IM chat window
 | PrefetchInventory | Bool | True | Should the bot preload the inventory contents
+| PrefetchInventoryDepth | Int | 2 | How far into the inventory should it preload
 | PrefetchAvatarDisplaynames | Bool | True | Should it try and auto fetch display names for avatars
 | PrefetchGroupMembers | Bool | False | Should it auto load group membership
 | PrefetchGroupRoles | Bool | False | Shoud it auto load group roles
