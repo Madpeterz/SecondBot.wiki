@@ -31,8 +31,5 @@ Say|||0~#~world
 ### Status
 ---
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/3765/badge)](https://bestpractices.coreinfrastructure.org/projects/3765)
-
-
-### [View Legacy homepage](https://github.com/Madpeterz/SecondBot/wiki/%5BLegacy%5D-Secondbot-homepage) 
 ---
 
