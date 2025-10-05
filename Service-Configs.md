@@ -101,6 +101,7 @@
 | InteractionCommandName | String | Go | What a message has to start with to trigger the interaction
 | InteractionHttpTarget | String | https://localhost/interaction.php | where should it send the event if HTTP (to disable set to anything without http at the start)
 | InteractionChannelNumber | Int | -1 | What discord text chat channel should the bot be listening to for this
+| ClearChatOnConnect | Bool | True | Should the bot clear non command channels on start
 | hideChatterName | Bool | False | Should the bot not use the persons name from discord in the chat (example SecondBot: Madpeter: Hello)
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
