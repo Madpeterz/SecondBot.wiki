@@ -84,7 +84,7 @@
 | EnforceTimeWindow | Bool | False | Should the bot force unixtime on signed commands to stop replay attacks
 | TimeWindowSecs | Int | 35 | How long should commands be treated as vaild for (larger windows help stop commands failing due to poor clock sync but increase attack time period)
 | AllowServiceControl | Bool | False | Allow commands to control bot services (including config) [excludes commands service]
-| CommandHistoryLogResults | Bool | False | Also log the results from the command, if false results are replaced with a empty string
+| CommandHistoryLogResults | Bool | False | Also log the results from the command, if false results are replaced with "~hidden~"
 | HideStatusOutput | Bool | False | Hide this service from the status output system
 
 
